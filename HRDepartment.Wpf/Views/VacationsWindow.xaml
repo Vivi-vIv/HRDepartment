@@ -1,0 +1,67 @@
+<Window x:Class="HRDepartment.Wpf.Views.VacationsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Отпуска" Width="1100" Height="740" MinWidth="900"
+        WindowStartupLocation="CenterOwner" ShowInTaskbar="False"
+        Style="{StaticResource WindowStyle}">
+    <Grid Margin="28,18,28,18">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <TextBlock Grid.Row="0" Text="Отпуска сотрудников" Style="{StaticResource TitleText}"/>
+        <StackPanel Grid.Row="1" Margin="0,8,0,10" Width="420" HorizontalAlignment="Left">
+            <TextBlock Text="Показать отпуска" Style="{StaticResource FieldLabel}"/>
+            <ComboBox x:Name="FilterBox" DisplayMemberPath="FullName" SelectedValuePath="EmployeeId" SelectionChanged="Filter_Selected"/>
+        </StackPanel>
+        <DataGrid x:Name="VacationsGrid" Grid.Row="2">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Сотрудник" Binding="{Binding EmployeeName}" Width="2*"/>
+                <DataGridTextColumn Header="Тип отпуска" Binding="{Binding TypeName}" Width="*"/>
+                <DataGridTextColumn Header="Дата начала" Binding="{Binding StartText}" Width="130"/>
+                <DataGridTextColumn Header="Дата окончания" Binding="{Binding EndText}" Width="150"/>
+            </DataGrid.Columns>
+        </DataGrid>
+        <Border x:Name="AddPanel" Grid.Row="3" Margin="0,14,0,0" Background="{StaticResource CardBrush}"
+                BorderBrush="{StaticResource LineBrush}" BorderThickness="1" CornerRadius="8" Padding="16,8,16,14">
+            <StackPanel>
+                <TextBlock Text="Регистрация отпуска" FontWeight="Bold" Foreground="{StaticResource PrimaryDarkBrush}"/>
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="2*"/>
+                        <ColumnDefinition Width="12"/>
+                        <ColumnDefinition Width="1.4*"/>
+                        <ColumnDefinition Width="12"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="12"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <StackPanel Grid.Column="0">
+                        <TextBlock Text="Сотрудник" Style="{StaticResource FieldLabel}"/>
+                        <ComboBox x:Name="EmployeeBox" DisplayMemberPath="FullName" SelectedValuePath="EmployeeId"/>
+                    </StackPanel>
+                    <StackPanel Grid.Column="2">
+                        <TextBlock Text="Тип отпуска" Style="{StaticResource FieldLabel}"/>
+                        <ComboBox x:Name="TypeBox" DisplayMemberPath="TypeName" SelectedValuePath="VacationTypeId"/>
+                    </StackPanel>
+                    <StackPanel Grid.Column="4">
+                        <TextBlock Text="Дата начала" Style="{StaticResource FieldLabel}"/>
+                        <DatePicker x:Name="StartPicker"/>
+                    </StackPanel>
+                    <StackPanel Grid.Column="6">
+                        <TextBlock Text="Дата окончания" Style="{StaticResource FieldLabel}"/>
+                        <DatePicker x:Name="EndPicker"/>
+                    </StackPanel>
+                </Grid>
+                <TextBlock x:Name="ErrorText" Style="{StaticResource ErrorText}"/>
+                <StackPanel Orientation="Horizontal" Margin="0,10,0,0">
+                    <Button x:Name="AddButton" Content="Добавить" Style="{StaticResource PrimaryButton}" Click="Add_Click"/>
+                    <Button Content="Удалить выбранный" Style="{StaticResource DangerButton}" Click="Delete_Click"/>
+                    <Button Content="Закрыть" Style="{StaticResource SecondaryButton}" IsCancel="True"/>
+                </StackPanel>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

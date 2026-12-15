@@ -1,0 +1,36 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HRDepartment.Common", "HRDepartment.Common\HRDepartment.Common.csproj", "{1A3187A6-7668-478F-A157-4D9318904682}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HRDepartment.Api", "HRDepartment.Api\HRDepartment.Api.csproj", "{A48C0AA0-3742-4AEA-B2B3-0E55A1E51D02}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HRDepartment.Tests", "HRDepartment.Tests\HRDepartment.Tests.csproj", "{2F54EBAF-4030-49F4-A510-A9FB00253C53}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HRDepartment.Wpf", "HRDepartment.Wpf\HRDepartment.Wpf.csproj", "{52F643B0-9357-42AC-B027-67766004D7A7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1A3187A6-7668-478F-A157-4D9318904682}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A3187A6-7668-478F-A157-4D9318904682}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A3187A6-7668-478F-A157-4D9318904682}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A3187A6-7668-478F-A157-4D9318904682}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A48C0AA0-3742-4AEA-B2B3-0E55A1E51D02}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A48C0AA0-3742-4AEA-B2B3-0E55A1E51D02}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A48C0AA0-3742-4AEA-B2B3-0E55A1E51D02}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A48C0AA0-3742-4AEA-B2B3-0E55A1E51D02}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2F54EBAF-4030-49F4-A510-A9FB00253C53}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2F54EBAF-4030-49F4-A510-A9FB00253C53}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2F54EBAF-4030-49F4-A510-A9FB00253C53}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2F54EBAF-4030-49F4-A510-A9FB00253C53}.Release|Any CPU.Build.0 = Release|Any CPU
+		{52F643B0-9357-42AC-B027-67766004D7A7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52F643B0-9357-42AC-B027-67766004D7A7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52F643B0-9357-42AC-B027-67766004D7A7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52F643B0-9357-42AC-B027-67766004D7A7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
